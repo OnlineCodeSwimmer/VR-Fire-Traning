@@ -1,0 +1,67 @@
+{
+  "checked_scene_and_prefab_files": 84,
+  "missing_guids": {
+    "8938f010b6d8ddb4aa5a1bee57205791": [
+      "Assets\\Samples\\XR Interaction Toolkit\\3.1.2\\Starter Assets\\DemoScene.unity:100"
+    ],
+    "0b562dd0a8294f54a87c02b70b052759": [
+      "Assets\\Samples\\XR Interaction Toolkit\\3.1.2\\Starter Assets\\DemoSceneAssets\\Prefabs\\UI\\Dropdown.prefab:209",
+      "Assets\\Samples\\XR Interaction Toolkit\\3.1.2\\Starter Assets\\DemoSceneAssets\\Prefabs\\UI\\Dropdown.prefab:943",
+      "Assets\\Samples\\XR Interaction Toolkit\\3.1.2\\Starter Assets\\DemoSceneAssets\\Prefabs\\UI\\MinMaxSlider.prefab:147",
+      "Assets\\Samples\\XR Interaction Toolkit\\3.1.2\\Starter Assets\\DemoSceneAssets\\Prefabs\\UI\\Scroll UI Sample.prefab:158",
+      "Assets\\Samples\\XR Interaction Toolkit\\3.1.2\\Starter Assets\\DemoSceneAssets\\Prefabs\\UI\\Scroll UI Sample.prefab:327",
+      "Assets\\Samples\\XR Interaction Toolkit\\3.1.2\\Starter Assets\\DemoSceneAssets\\Prefabs\\UI\\Scroll UI Sample.prefab:479",
+      "Assets\\Samples\\XR Interaction Toolkit\\3.1.2\\Starter Assets\\DemoSceneAssets\\Prefabs\\UI\\Scroll UI Sample.prefab:1002"
+    ],
+    "d0aadb92d3d05c14b8125b75d8c3e487": [
+      "Assets\\VRTemplateAssets\\Prefabs\\Setup\\Affordance Callouts Left.prefab:267",
+      "Assets\\VRTemplateAssets\\Prefabs\\Setup\\Affordance Callouts Right.prefab:760"
+    ],
+    "cf1def1317ea06e4ca9ae70ca079cf15": [
+      "Assets\\VRTemplateAssets\\Prefabs\\Setup\\Affordance Callouts Left.prefab:393",
+      "Assets\\VRTemplateAssets\\Prefabs\\Setup\\Affordance Callouts Right.prefab:835"
+    ],
+    "364a613a8d65a38469900c9133e5e4d1": [
+      "Assets\\VRTemplateAssets\\Prefabs\\Setup\\Affordance Callouts Left.prefab:788",
+      "Assets\\VRTemplateAssets\\Prefabs\\Setup\\Affordance Callouts Right.prefab:322"
+    ],
+    "5c6ccbe197b55e8488026ad8ba0e9e76": [
+      "Assets\\VRTemplateAssets\\Prefabs\\Setup\\Affordance Callouts Left.prefab:864",
+      "Assets\\VRTemplateAssets\\Prefabs\\Setup\\Affordance Callouts Right.prefab:985"
+    ],
+    "03c5819fc78e71445b89fb2922641328": [
+      "Assets\\VRTemplateAssets\\Prefabs\\TutorialPlayer\\Tutorial Player.prefab:62",
+      "Assets\\VRTemplateAssets\\Prefabs\\TutorialPlayer\\Tutorial Player.prefab:441",
+      "Assets\\VRTemplateAssets\\Prefabs\\TutorialPlayer\\Tutorial Player.prefab:1294",
+      "Assets\\VRTemplateAssets\\Prefabs\\TutorialPlayer\\Tutorial Player.prefab:1547",
+      "Assets\\VRTemplateAssets\\Prefabs\\UI\\Dropdown.prefab:64",
+      "Assets\\VRTemplateAssets\\Prefabs\\UI\\Dropdown.prefab:618",
+      "Assets\\VRTemplateAssets\\Prefabs\\UI\\Dropdown.prefab:1063",
+      "Assets\\VRTemplateAssets\\Prefabs\\UI\\Dropdown.prefab:1139",
+      "Assets\\VRTemplateAssets\\Prefabs\\UI\\Dropdown.prefab:1215",
+      "Assets\\VRTemplateAssets\\Prefabs\\UI\\Dropdown.prefab:1293",
+      "Assets\\VRTemplateAssets\\Prefabs\\UI\\Dropdown.prefab:1418",
+      "Assets\\VRTemplateAssets\\Prefabs\\UI\\Dropdown.prefab:1494",
+      "Assets\\VRTemplateAssets\\Prefabs\\UI\\Dropdown.prefab:1573",
+      "Assets\\VRTemplateAssets\\Prefabs\\UI\\List Item Slider.prefab:244",
+      "Assets\\VRTemplateAssets\\Prefabs\\UI\\List Item Slider.prefab:822",
+      "Assets\\VRTemplateAssets\\Prefabs\\UI\\List Item Slider.prefab:1034",
+      "Assets\\VRTemplateAssets\\Prefabs\\UI\\List Item Toggle.prefab:64",
+      "Assets\\VRTemplateAssets\\Prefabs\\UI\\List Item Toggle.prefab:384",
+      "Assets\\VRTemplateAssets\\Prefabs\\UI\\List Item Toggle.prefab:460",
+      "Assets\\VRTemplateAssets\\Prefabs\\UI\\List Item Toggle.prefab:755",
+      "Assets\\VRTemplateAssets\\Prefabs\\UI\\Spatial Panel Scroll.prefab:600"
+    ],
+    "364d9f7f79234c54d9b0c4b69675721a": [
+      "Assets\\VRTemplateAssets\\Prefabs\\TutorialPlayer\\Tutorial Player.prefab:1752",
+      "Assets\\VRTemplateAssets\\Prefabs\\UI\\Dropdown.prefab:375",
+      "Assets\\VRTemplateAssets\\Prefabs\\UI\\List Item Slider.prefab:495"
+    ],
+    "67aa1bab992234a228dea51cfd716ab6": [
+      "Assets\\VRTemplateAssets\\Prefabs\\UI\\List Item Slider.prefab:252"
+    ],
+    "911eaa593b4396549babeedeae9c8d33": [
+      "Assets\\VRTemplateAssets\\Prefabs\\UI\\Spatial Panel Scroll.prefab:456"
+    ]
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "jsonrpc": "2.0",
+  "id": 30,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"success\":true,\"message\":\"Code executed successfully.\",\"data\":{\"result\":{\"scene\":\"Assets/Scenes/BasicScene.unity\",\"playing\":false,\"fixedDeltaTime\":0.02,\"maximumDeltaTime\":0.333333343,\"targetFrameRate\":-1,\"vsync\":0,\"grabbedObjects\":[{\"id\":31942,\"path\":\"Cube (8)\",\"active\":true,\"selected\":false,\"movementType\":\"VelocityTracking\",\"currentMovementType\":\"VelocityTracking\",\"smoothPosition\":false,\"smoothRotation\":false,\"velocityScale\":1.0,\"velocityDamping\":1.0,\"angularVelocityScale\":1.0,\"attachEaseInTime\":0.15,\"rigidbody\":{\"interpolation\":\"None\",\"isKinematic\":false,\"mass\":1.0,\"useGravity\":true,\"collisionDetection\":\"Discrete\",\"constraints\":\"None\"},\"components\":[\"UnityEngine.Transform\",\"UnityEngine.MeshFilter\",\"UnityEngine.MeshRenderer\",\"UnityEngine.BoxCollider\",\"UnityEngine.Rigidbody\",\"UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable\"]},{\"id\":32062,\"path\":\"Cube (9)\",\"active\":true,\"selected\":false,\"movementType\":\"VelocityTracking\",\"currentMovementType\":\"VelocityTracking\",\"smoothPosition\":false,\"smoothRotation\":false,\"velocityScale\":1.0,\"velocityDamping\":1.0,\"angularVelocityScale\":1.0,\"attachEaseInTime\":0.15,\"rigidbody\":{\"interpolation\":\"None\",\"isKinematic\":false,\"mass\":1.0,\"useGravity\":true,\"collisionDetection\":\"Discrete\",\"constraints\":\"None\"},\"components\":[\"UnityEngine.Transform\",\"UnityEngine.MeshFilter\",\"UnityEngine.MeshRenderer\",\"UnityEngine.BoxCollider\",\"UnityEngine.Rigidbody\",\"UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable\"]},{\"id\":32076,\"path\":\"Cube (5)\",\"active\":true,\"selected\":false,\"movementType\":\"VelocityTracking\",\"currentMovementType\":\"VelocityTracking\",\"smoothPosition\":false,\"smoothRotation\":false,\"velocityScale\":1.0,\"velocityDamping\":1.0,\"angularVelocityScale\":1.0,\"attachEaseInTime\":0.15,\"rigidbody\":{\"interpolation\":\"None\",\"isKinematic\":false,\"mass\":1.0,\"useGravity\":true,\"collisionDetection\":\"Discrete\",\"constraints\":\"None\"},\"components\":[\"UnityEngine.Transform\",\"UnityEngine.MeshFilter\",\"UnityEngine.MeshRenderer\",\"UnityEngine.BoxCollider\",\"UnityEngine.Rigidbody\",\"UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable\"]},{\"id\":32258,\"path\":\"Cube (7)\",\"active\":true,\"selected\":false,\"movementType\":\"VelocityTracking\",\"currentMovementType\":\"VelocityTracking\",\"smoothPosition\":false,\"smoothRotation\":false,\"velocityScale\":1.0,\"velocityDamping\":1.0,\"angularVelocityScale\":1.0,\"attachEaseInTime\":0.15,\"rigidbody\":{\"interpolation\":\"None\",\"isKinematic\":false,\"mass\":1.0,\"useGravity\":true,\"collisionDetection\":\"Discrete\",\"constraints\":\"None\"},\"components\":[\"UnityEngine.Transform\",\"UnityEngine.MeshFilter\",\"UnityEngine.MeshRenderer\",\"UnityEngine.BoxCollider\",\"UnityEngine.Rigidbody\",\"UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable\"]},{\"id\":32594,\"path\":\"Cube (2)\",\"active\":true,\"selected\":false,\"movementType\":\"VelocityTracking\",\"currentMovementType\":\"VelocityTracking\",\"smoothPosition\":false,\"smoothRotation\":false,\"velocityScale\":1.0,\"velocityDamping\":1.0,\"angularVelocityScale\":1.0,\"attachEaseInTime\":0.15,\"rigidbody\":{\"interpolation\":\"None\",\"isKinematic\":false,\"mass\":1.0,\"useGravity\":true,\"collisionDetection\":\"Discrete\",\"constraints\":\"None\"},\"components\":[\"UnityEngine.Transform\",\"UnityEngine.MeshFilter\",\"UnityEngine.MeshRenderer\",\"UnityEngine.BoxCollider\",\"UnityEngine.Rigidbody\",\"UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable\"]},{\"id\":32656,\"path\":\"Cube (6)\",\"active\":true,\"selected\":false,\"movementType\":\"VelocityTracking\",\"currentMovementType\":\"VelocityTracking\",\"smoothPosition\":false,\"smoothRotation\":false,\"velocityScale\":1.0,\"velocityDamping\":1.0,\"angularVelocityScale\":1.0,\"attachEaseInTime\":0.15,\"rigidbody\":{\"interpolation\":\"None\",\"isKinematic\":false,\"mass\":1.0,\"useGravity\":true,\"collisionDetection\":\"Discrete\",\"constraints\":\"None\"},\"components\":[\"UnityEngine.Transform\",\"UnityEngine.MeshFilter\",\"UnityEngine.MeshRenderer\",\"UnityEngine.BoxCollider\",\"UnityEngine.Rigidbody\",\"UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable\"]},{\"id\":32910,\"path\":\"Cube (10)\",\"active\":true,\"selected\":false,\"movementType\":\"VelocityTracking\",\"currentMovementType\":\"VelocityTracking\",\"smoothPosition\":false,\"smoothRotation\":false,\"velocityScale\":1.0,\"velocityDamping\":1.0,\"angularVelocityScale\":1.0,\"attachEaseInTime\":0.15,\"rigidbody\":{\"interpolation\":\"None\",\"isKinematic\":false,\"mass\":1.0,\"useGravity\":true,\"collisionDetection\":\"Discrete\",\"constraints\":\"None\"},\"components\":[\"UnityEngine.Transform\",\"UnityEngine.MeshFilter\",\"UnityEngine.MeshRenderer\",\"UnityEngine.BoxCollider\",\"UnityEngine.Rigidbody\",\"UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable\"]}],\"interactors\":[{\"path\":\"Player/RightHand\",\"type\":\"UnityEngine.XR.Interaction.Toolkit.Interactors.XRDirectInteractor\",\"active\":true,\"enabled\":true,\"movementOverride\":null},{\"path\":\"Player/LeftHand\",\"type\":\"UnityEngine.XR.Interaction.Toolkit.Interactors.XRDirectInteractor\",\"active\":true,\"enabled\":true,\"movementOverride\":null}],\"cameras\":[{\"path\":\"Player/Camera Offset/Main Camera\",\"active\":true,\"enabled\":true,\"clearFlags\":\"Skybox\",\"targetTexture\":null,\"postProcessing\":false,\"antialiasing\":\"None\"}]},\"compiler\":\"codedom\"}}"
+      }
+    ],
+    "structuredContent": {
+      "success": true,
+      "message": "Code executed successfully.",
+      "data": {
+        "result": {
+          "scene": "Assets/Scenes/BasicScene.unity",
+          "playing": false,
+          "fixedDeltaTime": 0.02,
+          "maximumDeltaTime": 0.333333343,
+          "targetFrameRate": -1,
+          "vsync": 0,
+          "grabbedObjects": [
+            {
+              "id": 31942,
+              "path": "Cube (8)",
+              "active": true,
+              "selected": false,
+              "movementType": "VelocityTracking",
+              "currentMovementType": "VelocityTracking",
+              "smoothPosition": false,
+              "smoothRotation": false,
+              "velocityScale": 1.0,
+              "velocityDamping": 1.0,
+              "angularVelocityScale": 1.0,
+              "attachEaseInTime": 0.15,
+              "rigidbody": {
+                "interpolation": "None",
+                "isKinematic": false,
+                "mass": 1.0,
+                "useGravity": true,
+                "collisionDetection": "Discrete",
+                "constraints": "None"
+              },
+              "components": [
+                "UnityEngine.Transform",
+                "UnityEngine.MeshFilter",
+                "UnityEngine.MeshRenderer",
+                "UnityEngine.BoxCollider",
+                "UnityEngine.Rigidbody",
+                "UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable"
+              ]
+            },
+            {
+              "id": 32062,
+              "path": "Cube (9)",
+              "active": true,
+              "selected": false,
+              "movementType": "VelocityTracking",
+              "currentMovementType": "VelocityTracking",
+              "smoothPosition": false,
+              "smoothRotation": false,
+              "velocityScale": 1.0,
+              "velocityDamping": 1.0,
+              "angularVelocityScale": 1.0,
+              "attachEaseInTime": 0.15,
+              "rigidbody": {
+                "interpolation": "None",
+                "isKinematic": false,
+                "mass": 1.0,
+                "useGravity": true,
+                "collisionDetection": "Discrete",
+                "constraints": "None"
+              },
+              "components": [
+                "UnityEngine.Transform",
+                "UnityEngine.MeshFilter",
+                "UnityEngine.MeshRenderer",
+                "UnityEngine.BoxCollider",
+                "UnityEngine.Rigidbody",
+                "UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable"
+              ]
+            },
+            {
+              "id": 32076,
+              "path": "Cube (5)",
+              "active": true,
+              "selected": false,
+              "movementType": "VelocityTracking",
+              "currentMovementType": "VelocityTracking",
+              "smoothPosition": false,
+              "smoothRotation": false,
+              "velocityScale": 1.0,
+              "velocityDamping": 1.0,
+              "angularVelocityScale": 1.0,
+              "attachEaseInTime": 0.15,
+              "rigidbody": {
+                "interpolation": "None",
+                "isKinematic": false,
+                "mass": 1.0,
+                "useGravity": true,
+                "collisionDetection": "Discrete",
+                "constraints": "None"
+              },
+              "components": [
+                "UnityEngine.Transform",
+                "UnityEngine.MeshFilter",
+                "UnityEngine.MeshRenderer",
+                "UnityEngine.BoxCollider",
+                "UnityEngine.Rigidbody",
+                "UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable"
+              ]
+            },
+            {
+              "id": 32258,
+              "path": "Cube (7)",
+              "active": true,
+              "selected": false,
+              "movementType": "VelocityTracking",
+              "currentMovementType": "VelocityTracking",
+              "smoothPosition": false,
+              "smoothRotation": false,
+              "velocityScale": 1.0,
+              "velocityDamping": 1.0,
+              "angularVelocityScale": 1.0,
+              "attachEaseInTime": 0.15,
+              "rigidbody": {
+                "interpolation": "None",
+                "isKinematic": false,
+                "mass": 1.0,
+                "useGravity": true,
+                "collisionDetection": "Discrete",
+                "constraints": "None"
+              },
+              "components": [
+                "UnityEngine.Transform",
+                "UnityEngine.MeshFilter",
+                "UnityEngine.MeshRenderer",
+                "UnityEngine.BoxCollider",
+                "UnityEngine.Rigidbody",
+                "UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable"
+              ]
+            },
+            {
+              "id": 32594,
+              "path": "Cube (2)",
+              "active": true,
+              "selected": false,
+              "movementType": "VelocityTracking",
+              "currentMovementType": "VelocityTracking",
+              "smoothPosition": false,
+              "smoothRotation": false,
+              "velocityScale": 1.0,
+              "velocityDamping": 1.0,
+              "angularVelocityScale": 1.0,
+              "attachEaseInTime": 0.15,
+              "rigidbody": {
+                "interpolation": "None",
+                "isKinematic": false,
+                "mass": 1.0,
+                "useGravity": true,
+                "collisionDetection": "Discrete",
+                "constraints": "None"
+              },
+              "components": [
+                "UnityEngine.Transform",
+                "UnityEngine.MeshFilter",
+                "UnityEngine.MeshRenderer",
+                "UnityEngine.BoxCollider",
+                "UnityEngine.Rigidbody",
+                "UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable"
+              ]
+            },
+            {
+              "id": 32656,
+              "path": "Cube (6)",
+              "active": true,
+              "selected": false,
+              "movementType": "VelocityTracking",
+              "currentMovementType": "VelocityTracking",
+              "smoothPosition": false,
+              "smoothRotation": false,
+              "velocityScale": 1.0,
+              "velocityDamping": 1.0,
+              "angularVelocityScale": 1.0,
+              "attachEaseInTime": 0.15,
+              "rigidbody": {
+                "interpolation": "None",
+                "isKinematic": false,
+                "mass": 1.0,
+                "useGravity": true,
+                "collisionDetection": "Discrete",
+                "constraints": "None"
+              },
+              "components": [
+                "UnityEngine.Transform",
+                "UnityEngine.MeshFilter",
+                "UnityEngine.MeshRenderer",
+                "UnityEngine.BoxCollider",
+                "UnityEngine.Rigidbody",
+                "UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable"
+              ]
+            },
+            {
+              "id": 32910,
+              "path": "Cube (10)",
+              "active": true,
+              "selected": false,
+              "movementType": "VelocityTracking",
+              "currentMovementType": "VelocityTracking",
+              "smoothPosition": false,
+              "smoothRotation": false,
+              "velocityScale": 1.0,
+              "velocityDamping": 1.0,
+              "angularVelocityScale": 1.0,
+              "attachEaseInTime": 0.15,
+              "rigidbody": {
+                "interpolation": "None",
+                "isKinematic": false,
+                "mass": 1.0,
+                "useGravity": true,
+                "collisionDetection": "Discrete",
+                "constraints": "None"
+              },
+              "components": [
+                "UnityEngine.Transform",
+                "UnityEngine.MeshFilter",
+                "UnityEngine.MeshRenderer",
+                "UnityEngine.BoxCollider",
+                "UnityEngine.Rigidbody",
+                "UnityEngine.XR.Interaction.Toolkit.Interactables.XRGrabInteractable"
+              ]
+            }
+          ],
+          "interactors": [
+            {
+              "path": "Player/RightHand",
+              "type": "UnityEngine.XR.Interaction.Toolkit.Interactors.XRDirectInteractor",
+              "active": true,
+              "enabled": true,
+              "movementOverride": null
+            },
+            {
+              "path": "Player/LeftHand",
+              "type": "UnityEngine.XR.Interaction.Toolkit.Interactors.XRDirectInteractor",
+              "active": true,
+              "enabled": true,
+              "movementOverride": null
+            }
+          ],
+          "cameras": [
+            {
+              "path": "Player/Camera Offset/Main Camera",
+              "active": true,
+              "enabled": true,
+              "clearFlags": "Skybox",
+              "targetTexture": null,
+              "postProcessing": false,
+              "antialiasing": "None"
+            }
+          ]
+        },
+        "compiler": "codedom"
+      }
+    },
+    "isError": false
+  }
+}

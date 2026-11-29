@@ -1,0 +1,81 @@
+{
+  "missing_xr_scripts": [
+    {
+      "asset": "Assets\\XR\\Settings\\Open XR Package Settings.asset",
+      "line": 1576,
+      "fileID": "3125381194089690783",
+      "script_guid": "96efa89124dda0941802f28ad8249b87",
+      "m_Name": "MockDriver Standalone",
+      "m_enabled": "0",
+      "m_Enabled": "1",
+      "featureIdInternal": "com.unity.openxr.feature.mockdriver",
+      "nameUi": "Mock Driver",
+      "referenced_by_current_platform_settings": false
+    }
+  ],
+  "empty_xr_script_references": [
+    {
+      "asset": "Assets\\XR\\Settings\\Open XR Package Settings.asset",
+      "line": 811,
+      "fileID": "-1557233674024107270",
+      "m_Name": "DPadInteraction Standalone",
+      "m_enabled": "0",
+      "m_EditorClassIdentifier": "Unity.XR.OpenXR:UnityEngine.XR.OpenXR.Features.Interactions:DPadInteraction",
+      "referenced_by_current_platform_settings": true
+    },
+    {
+      "asset": "Assets\\XR\\Settings\\Open XR Package Settings.asset",
+      "line": 1839,
+      "fileID": "4451366187881382638",
+      "m_Name": "PalmPoseInteraction Standalone",
+      "m_enabled": "0",
+      "m_EditorClassIdentifier": "Unity.XR.OpenXR:UnityEngine.XR.OpenXR.Features.Interactions:PalmPoseInteraction",
+      "referenced_by_current_platform_settings": true
+    },
+    {
+      "asset": "Assets\\XR\\Settings\\Open XR Package Settings.asset",
+      "line": 2419,
+      "fileID": "9102471286040768883",
+      "m_Name": "Standalone",
+      "m_EditorClassIdentifier": "Unity.XR.OpenXR:UnityEngine.XR.OpenXR:OpenXRSettings",
+      "referenced_by_current_platform_settings": false
+    }
+  ],
+  "build_config_assets": [
+    {
+      "key": "Unity.XR.Oculus.Settings",
+      "asset": "Assets\\XR\\Settings\\Oculus Settings.asset",
+      "guid": "bfa1182bd221b4ca89619141f66f1260"
+    },
+    {
+      "key": "Unity.XR.WindowsMR.Settings",
+      "asset": null,
+      "guid": "dc5a169419fa04987b057f65238cf3ba"
+    },
+    {
+      "key": "UnityEditor.XR.ARCore.ARCoreSettings",
+      "asset": null,
+      "guid": "9bec1ce6a03ccba4b9a8215241b32e63"
+    },
+    {
+      "key": "UnityEditor.XR.ARKit.ARKitSettings",
+      "asset": null,
+      "guid": "a49cadc1a815591479693b955ccf08c1"
+    },
+    {
+      "key": "com.unity.input.settings.actions",
+      "asset": null,
+      "guid": "985fdffee33a5944396199c6b7145dd4"
+    },
+    {
+      "key": "com.unity.xr.management.loader_settings",
+      "asset": "Assets\\XR\\XRGeneralSettingsPerBuildTarget.asset",
+      "guid": "39616d911e22eb14aaf1852b5fcba814"
+    },
+    {
+      "key": "com.unity.xr.openxr.settings4",
+      "asset": "Assets\\XR\\Settings\\Open XR Package Settings.asset",
+      "guid": "a9a6963505ddf7f4d886008c6dc86122"
+    }
+  ]
+}

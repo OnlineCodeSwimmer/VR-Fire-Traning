@@ -1,0 +1,33 @@
+{
+  "blender": "5.2.0 LTS",
+  "triangles": {
+    "BottleVisual": 4592,
+    "Label": 48,
+    "LeverVisual": 372,
+    "Hose": 1440,
+    "NozzleVisual": 980,
+    "PinVisual": 844
+  },
+  "total_triangles": 8276,
+  "hose_bones": 12,
+  "parts": [
+    "Bottle",
+    "Label",
+    "SafetyPin",
+    "SqueezeLever",
+    "Nozzle",
+    "Hose"
+  ],
+  "anchors": [
+    "BodyGrip",
+    "LeverHingeAxis",
+    "PinSocket",
+    "PinPullAxis",
+    "PinGrip",
+    "NozzleGrip",
+    "NozzleDock",
+    "HoseOutlet",
+    "HoseInlet",
+    "SprayOrigin"
+  ]
+}

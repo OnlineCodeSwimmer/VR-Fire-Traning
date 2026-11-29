@@ -1,0 +1,54 @@
+{
+  "unity_version": "2022.3.62f1c1",
+  "height_m": 0.5519999265670776,
+  "imported_triangles": 8212,
+  "hose_bones": 12,
+  "files": [
+    {
+      "path": "Assets/AIGC source/VRFireExtinguisher/Source~/VR_FireExtinguisher.blend",
+      "bytes": 223755,
+      "sha256": "2e4c8eb0eacbcdaa825dd7c587758d593afbca7cfc1b5ebf46243353ab340d83"
+    },
+    {
+      "path": "Assets/AIGC source/VRFireExtinguisher/Models/VR_FireExtinguisher.fbx",
+      "bytes": 224716,
+      "sha256": "e3ac659dee7d5371cb4e7a9a7263f1bb7fd18d646ce265abcb7d8c56339c1093"
+    },
+    {
+      "path": "Assets/AIGC source/VRFireExtinguisher/Previews/preview.png",
+      "bytes": 1970931,
+      "sha256": "4f6bf7c135c0141f05497fbc436a98cc37425b76a1541bb48d7586335c1c59f0"
+    },
+    {
+      "path": "Assets/AIGC source/VRFireExtinguisher/Previews/interaction_preview.png",
+      "bytes": 1962380,
+      "sha256": "6574c307edccb50155a05c10e083a3472f8c1de64b3b51962b8fad5a21aa34f8"
+    },
+    {
+      "path": "Assets/AIGC source/VRFireExtinguisher/Previews/preview_smooth.png",
+      "bytes": 1970931,
+      "sha256": "4f6bf7c135c0141f05497fbc436a98cc37425b76a1541bb48d7586335c1c59f0"
+    },
+    {
+      "path": "Assets/AIGC source/VRFireExtinguisher/Previews/concept.png",
+      "bytes": 2015211,
+      "sha256": "c90590b71e5c83c18c76722ed7520d37e3b6074d189bbd285770011065b5eb6d"
+    },
+    {
+      "path": "Assets/AIGC source/VRFireExtinguisher/Textures/FE_Label_ABC.png",
+      "bytes": 1074081,
+      "sha256": "7fc8b24a84ef1a3f9daad9d6cf87946c56ee9367e6efd17fe9552662442f5db7"
+    },
+    {
+      "path": "Assets/AIGC Source/VRFireExtinguisher/Previews/preview_hose_front.png",
+      "bytes": 1970931,
+      "sha256": "4f6bf7c135c0141f05497fbc436a98cc37425b76a1541bb48d7586335c1c59f0"
+    }
+  ],
+  "hose_surface": "smooth",
+  "hose_radius_m": 0.0102,
+  "label_renderer": "Bottle/Label",
+  "label_uv_ready": true,
+  "asset_type": "model_and_texture_only",
+  "hose_outlet_side": "opposite_handle_grip"
+}

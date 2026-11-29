@@ -1,0 +1,75 @@
+{
+  "jsonrpc": "2.0",
+  "id": 33,
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"success\":true,\"message\":\"Code executed successfully.\",\"data\":{\"result\":{\"drivers\":[{\"path\":\"Player/RightHand\",\"type\":\"UnityEngine.InputSystem.XR.TrackedPoseDriver\",\"enabled\":true,\"updateType\":\"UpdateAndBeforeRender\",\"trackingType\":\"RotationAndPosition\",\"localScale\":\"(1.00, 1.00, 1.00)\",\"worldScale\":\"(1.00, 1.00, 1.00)\"},{\"path\":\"Player/LeftHand\",\"type\":\"UnityEngine.InputSystem.XR.TrackedPoseDriver\",\"enabled\":true,\"updateType\":\"UpdateAndBeforeRender\",\"trackingType\":\"RotationAndPosition\",\"localScale\":\"(1.00, 1.00, 1.00)\",\"worldScale\":\"(1.00, 1.00, 1.00)\"},{\"path\":\"Player/Camera Offset/Main Camera\",\"type\":\"UnityEngine.InputSystem.XR.TrackedPoseDriver\",\"enabled\":true,\"updateType\":\"UpdateAndBeforeRender\",\"trackingType\":\"RotationAndPosition\",\"localScale\":\"(1.00, 1.00, 1.00)\",\"worldScale\":\"(1.00, 1.00, 1.00)\"}],\"playerColliders\":[{\"path\":\"Player/RightHand\",\"type\":\"SphereCollider\",\"enabled\":true,\"isTrigger\":true,\"layer\":0},{\"path\":\"Player/LeftHand\",\"type\":\"SphereCollider\",\"enabled\":true,\"isTrigger\":true,\"layer\":0},{\"path\":\"Player\",\"type\":\"CharacterController\",\"enabled\":true,\"isTrigger\":false,\"layer\":8}],\"sceneDirty\":false},\"compiler\":\"codedom\"}}"
+      }
+    ],
+    "structuredContent": {
+      "success": true,
+      "message": "Code executed successfully.",
+      "data": {
+        "result": {
+          "drivers": [
+            {
+              "path": "Player/RightHand",
+              "type": "UnityEngine.InputSystem.XR.TrackedPoseDriver",
+              "enabled": true,
+              "updateType": "UpdateAndBeforeRender",
+              "trackingType": "RotationAndPosition",
+              "localScale": "(1.00, 1.00, 1.00)",
+              "worldScale": "(1.00, 1.00, 1.00)"
+            },
+            {
+              "path": "Player/LeftHand",
+              "type": "UnityEngine.InputSystem.XR.TrackedPoseDriver",
+              "enabled": true,
+              "updateType": "UpdateAndBeforeRender",
+              "trackingType": "RotationAndPosition",
+              "localScale": "(1.00, 1.00, 1.00)",
+              "worldScale": "(1.00, 1.00, 1.00)"
+            },
+            {
+              "path": "Player/Camera Offset/Main Camera",
+              "type": "UnityEngine.InputSystem.XR.TrackedPoseDriver",
+              "enabled": true,
+              "updateType": "UpdateAndBeforeRender",
+              "trackingType": "RotationAndPosition",
+              "localScale": "(1.00, 1.00, 1.00)",
+              "worldScale": "(1.00, 1.00, 1.00)"
+            }
+          ],
+          "playerColliders": [
+            {
+              "path": "Player/RightHand",
+              "type": "SphereCollider",
+              "enabled": true,
+              "isTrigger": true,
+              "layer": 0
+            },
+            {
+              "path": "Player/LeftHand",
+              "type": "SphereCollider",
+              "enabled": true,
+              "isTrigger": true,
+              "layer": 0
+            },
+            {
+              "path": "Player",
+              "type": "CharacterController",
+              "enabled": true,
+              "isTrigger": false,
+              "layer": 8
+            }
+          ],
+          "sceneDirty": false
+        },
+        "compiler": "codedom"
+      }
+    },
+    "isError": false
+  }
+}
